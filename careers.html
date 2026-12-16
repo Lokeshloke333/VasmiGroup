@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Careers | Vasmi Group</title>
+  <meta name="description" content="Explore roles in design, technology and digital marketing in Visakhapatnam and submit your CV to Vasmi Group.">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" href="media/vasmi-mark.svg">
+  <link rel="preload" as="font" href="media/dm-sans.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <noscript><style>form,.choices,.product-display,.menu,#gesture{display:none!important}</style></noscript>
+  <script defer src="main.js"></script>
+  <link rel="stylesheet" href="inside.css">
+  <script defer src="pages.js"></script>
+
+</head>
+<body id="top" class="inside careers">
+<a href="#main" class="skip">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html#home" aria-label="Vasmi Group home"><img src="media/vasmi-group.svg" width="213" height="51" alt="Vasmi Group — Creating Your Identity"></a>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#home">Home</a>
+      <div class="nav-group">
+        <button type="button" class="caret" aria-expanded="false" aria-controls="service-links">Services</button>
+        <div id="service-links" hidden>
+          <a href="digital-marketing.html">Digital marketing</a>
+          <a href="web-designing.html">Software development</a>
+          <a href="graphic-designing.html">Graphic design</a>
+          <a href="index.html#services">All services</a>
+        </div>
+      </div>
+      <a href="our-products.html">Products</a>
+      <a href="about-us.html">About us</a>
+      <a href="careers.html" aria-current="page">Careers</a>
+      <a href="blog.html">Blog</a>
+      <a class="mobile-login" href="https://app.vasmigroup.com/api/auth/handoff/start">Login</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="login" href="https://app.vasmigroup.com/api/auth/handoff/start">Login</a>
+      <a href="contact-us.html" class="btn dark talk">Let's talk <span class="bubble" aria-hidden="true"></span></a>
+      <button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap inner-hero">
+    <div class="intro">
+      <div class="label"><i class="spark" aria-hidden="true"></i>Careers</div>
+      <h1>Grow with<br><span>Vasmi Group.</span></h1>
+      <p>Join designers, developers and marketers in Vizag who work together on real business problems. Tell us what you’d like to work on.</p>
+      <div class="actions"><a class="btn orange" href="#apply">Submit your CV</a><a class="btn outline" href="#roles">Explore roles</a></div>
+    </div>
+    <div class="object"><img src="media/coil.webp" alt="" fetchpriority="high" draggable="false"></div>
+  </section>
+  <section class="wrap section split roles" id="roles">
+    <div><div class="label"><i class="spark" aria-hidden="true"></i>Areas of interest</div><h2>Find your role<span>.</span></h2><p>Choose a role to see what to include in your application. We welcome CVs for future openings.</p></div>
+    <div class="faqs">
+      <details name="role"><summary>Frontend Developer<i class="plus"></i></summary><p>Build responsive websites and interfaces. Share an interface you’ve built and the decisions you made for mobile users.</p><a href="#apply" class="under" data-role="Frontend Developer">Apply for this role</a></details>
+      <details name="role"><summary>Full Stack Developer<i class="plus"></i></summary><p>Connect web applications to APIs and databases. Tell us about a feature you delivered from interface to backend.</p><a href="#apply" class="under" data-role="Full Stack Developer">Apply for this role</a></details>
+      <details name="role"><summary>Graphic Designer<i class="plus"></i></summary><p>Create identities, social campaigns and marketing materials. Include a portfolio link in your CV.</p><a href="#apply" class="under" data-role="Graphic Designer">Apply for this role</a></details>
+      <details name="role"><summary>Digital Marketing Executive<i class="plus"></i></summary><p>Plan, launch and measure campaigns across digital channels. Describe how you used results to improve a campaign.</p><a href="#apply" class="under" data-role="Digital Marketing Executive">Apply for this role</a></details>
+      <details name="role"><summary>Content Writer<i class="plus"></i></summary><p>Write website copy, articles and social content for different audiences. Include links to your writing samples.</p><a href="#apply" class="under" data-role="Content Writer">Apply for this role</a></details>
+      <details name="role"><summary>SEO Specialist<i class="plus"></i></summary><p>Research search behaviour, improve site content and monitor visibility. Share an example of a search problem you solved.</p><a href="#apply" class="under" data-role="SEO Specialist">Apply for this role</a></details>
+    </div>
+  </section>
+  <section class="section" id="apply">
+    <div class="wrap split">
+      <div><div class="label"><i class="spark" aria-hidden="true"></i>Apply</div><h2>Submit your CV<span>.</span></h2><p>Include your most relevant work and a portfolio link if you have one.</p></div>
+      <form id="application" method="post" enctype="multipart/form-data" action="https://vasmigroup.com/api/resume-upload.php">
+        <label>First name<input name="first_name" autocomplete="given-name" maxlength="80" required></label>
+        <label>Last name<input name="last_name" autocomplete="family-name" maxlength="80" required></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" maxlength="180" required></label>
+        <label>Phone number<input type="tel" name="phone_number" autocomplete="tel" required maxlength="25"></label>
+        <label>Nationality<input name="nationality" maxlength="80" required></label>
+        <label>Years of experience<input type="number" name="years_of_experience" inputmode="decimal" step="any" min="0" placeholder="0 for freshers" required></label>
+        <label class="full">Primary role<span class="select"><select name="jobrole" required><option value="">Select your role</option><option>Frontend Developer</option><option>Full Stack Developer</option><option>Graphic Designer</option><option>Digital Marketing Executive</option><option>Content Writer</option><option>SEO Specialist</option></select></span></label>
+        <label class="full upload"><input type="file" name="resumeup" accept=".doc,.docx,.pdf" required aria-label="Choose your CV"><i class="plus"></i><span>Choose a CV or drop it here</span><small>PDF, DOC or DOCX</small></label>
+        <label class="full consent"><input type="checkbox" name="handmade_contact" value="1" required>I consent to Vasmi Group contacting me using the information I’ve provided.</label>
+        <div class="full form-end"><button type="submit" class="btn dark">Review application</button><small id="application-note">Review your details before sending by email.</small></div>
+        <div class="full" id="application-status" role="status"></div>
+        <div class="full review" hidden>
+          <h3>Application summary</h3>
+          <p class="summary"></p>
+          <p class="how-to">Open the draft in your email app, attach your CV and send it to info@vasmigroup.com.</p>
+          <a class="btn orange mail" href="mailto:info@vasmigroup.com">Open email draft</a>
+        </div>
+      </form>
+      <noscript><a class="under" href="https://vasmigroup.com/careers">Open the application form</a></noscript>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="brand" href="index.html#home"><img src="media/vasmi-group.svg" width="213" height="51" alt="Vasmi Group — Creating Your Identity"></a>
+      <address>39-14-6/5, Madhavadhara–Murali Nagar Junction<br>Visakhapatnam, Andhra Pradesh 530007</address>
+      <div><a href="https://www.instagram.com/vasmigroup/">Instagram</a><a href="https://www.linkedin.com/company/vasmigroup">LinkedIn</a><a href="https://www.facebook.com/vasmigroup/">Facebook</a></div>
+    </div>
+    <div class="foot-pages"><a href="about-us.html">About us</a><a href="our-products.html">Products</a><a href="careers.html">Careers</a><a href="blog.html">Blog</a><a href="contact-us.html">Contact</a></div>
+    <div class="foot-low"><span>© 2026 Vasmi Group</span><a href="https://vasmigroup.com/privacy-policy">Privacy policy</a><a href="https://vasmigroup.com/terms-and-conditions">Terms</a><a href="#top">Back to top</a></div>
+  </div>
+</footer>
+</body></html>
